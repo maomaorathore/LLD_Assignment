@@ -1,0 +1,14 @@
+# Java class and build files
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE and OS files
+/.idea/
+*.iml
+*.log
+.DS_Store
+
+# VS Code
+.vscode/
